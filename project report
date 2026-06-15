@@ -1,0 +1,232 @@
+# PROJECT REPORT
+
+## Matrix Operations Tool
+
+### Submitted By
+
+**Name:** Samkit Goyal
+**Registration No.:** 25BAI10214
+
+### Technology Used
+
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+
+---
+
+# 1. Introduction
+
+Matrix operations are fundamental in mathematics, engineering, computer science, data analytics, artificial intelligence, and machine learning. Performing matrix calculations manually can be time-consuming and prone to errors. The Matrix Operations Tool is a browser-based application developed using React and pure JavaScript that enables users to perform various matrix calculations quickly and accurately.
+
+The application executes all computations directly in the browser without relying on external mathematical libraries such as NumPy, making it lightweight, efficient, and easy to deploy.
+
+---
+
+# 2. Objectives
+
+The primary objectives of this project are:
+
+* To perform basic matrix operations efficiently.
+* To provide a user-friendly interface for matrix calculations.
+* To implement matrix mathematics using pure JavaScript.
+* To support dynamic matrix sizes ranging from 2×2 to 5×5.
+* To validate user input and prevent invalid operations.
+
+---
+
+# 3. Problem Statement
+
+Students and professionals often require matrix calculations for academic and practical applications. Existing tools may require software installation or depend on external libraries. This project aims to provide a simple web-based solution capable of performing common matrix operations directly within a browser.
+
+---
+
+# 4. Scope of the Project
+
+The Matrix Operations Tool supports:
+
+* Matrix Addition
+* Matrix Subtraction
+* Matrix Multiplication
+* Matrix Transpose
+* Determinant Calculation
+* Dynamic Matrix Dimensions
+* Random Matrix Generation
+* Input Validation
+
+The application can be used by students, educators, researchers, and professionals for educational and computational purposes.
+
+---
+
+# 5. System Requirements
+
+## Hardware Requirements
+
+* Processor: Intel i3 or higher
+* RAM: 4 GB minimum
+* Storage: 100 MB free space
+
+## Software Requirements
+
+* Operating System: Windows, Linux, or macOS
+* Browser: Chrome, Firefox, Safari, or Edge
+* Node.js 16+ (for development)
+* npm or yarn package manager
+
+---
+
+# 6. Methodology
+
+The project follows a component-based architecture using React.
+
+### Step 1: Matrix Input
+
+Users enter matrix values and select dimensions for Matrix A and Matrix B.
+
+### Step 2: Validation
+
+The application validates:
+
+* Numeric inputs
+* Dimension compatibility
+* Square matrix requirements for determinants
+
+### Step 3: Computation
+
+Selected operations are executed using custom JavaScript functions.
+
+### Step 4: Result Display
+
+Results are displayed in matrix format or scalar format depending on the operation.
+
+---
+
+# 7. Matrix Operations Implemented
+
+## 7.1 Matrix Addition
+
+Adds corresponding elements of two matrices having the same dimensions.
+
+## 7.2 Matrix Subtraction
+
+Subtracts elements of Matrix B from Matrix A.
+
+## 7.3 Matrix Multiplication
+
+Multiplies matrices when the number of columns in Matrix A equals the number of rows in Matrix B.
+
+## 7.4 Matrix Transpose
+
+Converts rows into columns and columns into rows.
+
+## 7.5 Determinant
+
+Computes the determinant of square matrices using recursive minor expansion.
+
+---
+
+# 8. Algorithm
+
+### Matrix Addition
+
+1. Check dimensions.
+2. Add corresponding elements.
+3. Store and display result.
+
+### Matrix Multiplication
+
+1. Verify compatibility.
+2. Multiply rows by columns.
+3. Sum products.
+4. Store result matrix.
+
+### Determinant Calculation
+
+1. Check if matrix is square.
+2. Apply recursive minor expansion.
+3. Return determinant value.
+
+---
+
+# 9. Features
+
+* Dark-themed modern interface
+* Responsive design
+* Dynamic matrix sizes
+* Random matrix generation
+* Error handling and validation
+* Browser-based execution
+* No server dependency
+* Pure JavaScript implementation
+
+---
+
+# 10. Advantages
+
+* Fast calculations
+* User-friendly interface
+* Lightweight application
+* Cross-platform compatibility
+* No external math libraries required
+* Easy deployment and maintenance
+
+---
+
+# 11. Limitations
+
+* Supports matrices only up to 5×5.
+* Matrix inversion is not implemented.
+* Eigenvalue calculations are not available.
+* Large matrix computations may affect performance.
+
+---
+
+# 12. Future Enhancements
+
+The following features can be added in future versions:
+
+* Matrix Inverse
+* Eigenvalue and Eigenvector Computation
+* LU Decomposition
+* QR Factorization
+* Matrix Rank Calculation
+* Export Results to PDF
+* Graphical Visualization
+
+---
+
+# 13. Testing
+
+The application was tested for:
+
+* Valid matrix addition
+* Invalid dimension handling
+* Matrix multiplication
+* Determinant calculation
+* Dynamic matrix resizing
+* Random matrix generation
+* Error message display
+
+All major functionalities performed successfully.
+
+---
+
+# 14. Conclusion
+
+The Matrix Operations Tool successfully provides a browser-based platform for performing essential matrix calculations using React and pure JavaScript. The application demonstrates the practical implementation of linear algebra concepts while offering a responsive and intuitive user interface. It serves as an effective educational and computational tool for students and professionals.
+
+---
+
+# 15. References
+
+1. React Documentation – https://react.dev
+2. MDN JavaScript Documentation – https://developer.mozilla.org
+3. Linear Algebra and Its Applications by Gilbert Strang
+4. Introduction to Linear Algebra – MIT OpenCourseWare
+
+---
+
+**Project:** Matrix Operations Tool
+**Technology:** React & JavaScript
+**License:** MIT License
